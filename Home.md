@@ -1,0 +1,12 @@
+# Welcome to the rehpere wiki!
+
+This wiki is intended for maintainers, publishers and everybody who would have to edit this website.
+
+## Edition
+* What is Markdown ? (**Read first !!**)
+* Writing posts
+* Edit database
+  * Edit members
+  * Edit courses
+  * Edit bibliography
+* Edit pages

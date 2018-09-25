@@ -12,4 +12,4 @@ Ok, but what does that means ?! Let's break it into pieces:
 
 Want to write in bold ? just write `**my text**` -> **my text** (be careful to leave no space between the text and the `**`). In italic ? `*Italic*` -> *Italic*
 
-You can find many cheatsheet online. So for example take a look at [this one](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+You can find many cheatsheet online. So for example take a look at [this one](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) (YOU MUST READ IT BEFORE EDITING ANYTHING)

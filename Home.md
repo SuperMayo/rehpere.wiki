@@ -6,7 +6,7 @@ This wiki is intended for maintainers, publishers and everybody who would have t
 * [[What is Markdown|What is Markdown]] ? (**Read first !!**)
 * [[Writing posts|Writing posts]]
 * [[Edit database|YAML Database]]
-  * Edit members
+  * [[Edit members|Members data]]
   * Edit courses
   * Edit bibliography
 * Edit pages

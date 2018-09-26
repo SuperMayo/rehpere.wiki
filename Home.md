@@ -4,7 +4,7 @@ This wiki is intended for maintainers, publishers and everybody who would have t
 
 ## Edition
 * [[What is Markdown|What is Markdown]] ? (**Read first !!**)
-* Writing posts
+* [[Writing posts|Writing posts]]
 * Edit database
   * Edit members
   * Edit courses

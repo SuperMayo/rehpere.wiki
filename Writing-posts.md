@@ -50,7 +50,7 @@ Let's take a look at `front matter`:
 | `lang`   | Post lang. If french type `fr`, if english type `en`|
 | `anchor` | By default = `False`, if `True`, the post will be in front page of the website and will replace the less recent anchored articles. |
 
-> Don't forget to include the front matter in every post! **IMPORTANT**: You have to include it between the three dashed `---` on top and bottom.
+> Don't forget to include the front matter in every post! **IMPORTANT**: You have to include it between the three dashes `---` on top and bottom.
 
 ## Credits and more info
 These informations are from the [Jekyll documentation](https://jekyllrb.com/docs/posts/) that I highly recommend you to read if you want know more.

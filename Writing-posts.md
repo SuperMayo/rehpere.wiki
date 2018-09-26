@@ -53,4 +53,4 @@ Let's take a look at `front matter`:
 > Don't forget to include the front matter in every post! **IMPORTANT**: You have to include it between the three dashes `---` on top and bottom.
 
 ## Credits and more info
-These informations are from the [Jekyll documentation](https://jekyllrb.com/docs/posts/) that I highly recommend you to read if you want know more.
+These informations are from the [Jekyll documentation](https://jekyllrb.com/docs/posts/) that I highly recommend you to read if you want to know more.

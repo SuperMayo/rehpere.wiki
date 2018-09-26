@@ -28,7 +28,7 @@ In YAML you would write:
 
 # Syntax
 
-Each new element of a list is indexed by a hyphen `-` (*don't forget to leave space between dash and data*):
+Each new element of a list is indexed by a hyphen `-` (*don't forget to leave space between the hyphen `-` and the data*):
 ```YAML
 - Mercury
 - Venus

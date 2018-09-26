@@ -47,7 +47,7 @@ Let's take a look at `front matter`:
 | `title`  | The title of your post that will be printed on the website. Must be between quotation marks. |
 | `date`   | Same date as in the filename. |
 | `ref`    | This code is used to link articles that are available in multiple languages. To link multilingual articles, they just need to share the same `ref` variable. **Be careful to use a `ref` only once per set of articles**, otherwise bad bugs could happen ! |
-| `lang`   | Post lang. If french type `fr`, if english type `en`|
+| `lang`   | Post lang. `fr` if french, `en` if english |
 | `anchor` | By default = `False`, if `True`, the post will be in front page of the website and will replace the less recent anchored articles. |
 
 > Don't forget to include the front matter in every post! **IMPORTANT**: You have to include it between the three dashes `---` on top and bottom.

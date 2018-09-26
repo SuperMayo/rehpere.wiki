@@ -22,7 +22,7 @@ Where `YEAR` is a four-digit number, `MONTH` and `DAY` are both two-digit number
 Once you decided your filename. you can begin to write your post.
 All blog post files must begin with [front matter](https://jekyllrb.com/docs/front-matter/) which is typically used to set a layout or other meta data. Then you can just write plain markdown. Here is an example:
 
-```{md}
+```markdown
 ---
 layout: post
 title:  "My first Blog Post !"
